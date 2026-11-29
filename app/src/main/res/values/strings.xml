@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Sahla Aulia</string>
+
+    <!-- Header & Navigasi -->
+    <string name="hero_name">Sahla Aulia</string>
+    <string name="hero_role">Mahasiswa Humas &amp; Komunikasi Digital • UNJ</string>
+    <string name="hero_intro">Halo! Aku Sahla, mahasiswa Humas &amp; Komunikasi Digital di Universitas Negeri Jakarta. Aku senang merangkai cerita visual yang hangat, rapi, dan mudah dirasakan lewat lensa, suntingan, dan goresan gambar.</string>
+    <string name="nav_about">Tentang</string>
+    <string name="nav_skills">Keahlian</string>
+    <string name="nav_works">Karya</string>
+    <string name="nav_contact">Kontak</string>
+
+    <!-- Karakter / Gaya -->
+    <string name="trait_cheerful">Ceria</string>
+    <string name="trait_reliable">Dapat Diandalkan</string>
+    <string name="trait_calm">Kalem</string>
+
+    <!-- Deskripsi Konten Aksesibilitas -->
+    <string name="cd_profile_photo">Foto profil Sahla Aulia berbentuk lingkaran</string>
+    <string name="cd_cozy_cat">Ilustrasi kucing lucu yang tenang bersama bunga pink dan daun hijau</string>
+    <string name="cd_artwork_preview">Pratinjau karya gambar %1$s</string>
+    <string name="cd_copy_email">Salin alamat email</string>
+    <string name="cd_copy_instagram">Salin nama pengguna Instagram</string>
+    <string name="cd_close_dialog">Tutup pratinjau karya</string>
+
+    <!-- Bagian Tentang Saya & Kucing -->
+    <string name="section_about_label">KENALAN YUK</string>
+    <string name="section_about_title">Tentang Saya</string>
+    <string name="about_paragraph_1">Sebagai mahasiswa Hubungan Masyarakat dan Komunikasi Digital di UNJ, aku percaya komunikasi terbaik selalu lahir dari ketulusan, empati, dan visual yang tertata rapi.</string>
+    <string name="about_paragraph_2">Di keseharian, teman-teman mengenalku sebagai pribadi yang ceria, kalem saat menghadapi tenggat waktu, dan dapat diandalkan dalam kerja tim maupun proyek kreatif.</string>
+    <string name="cat_corner_badge">Teman Meja Kerja</string>
+    <string name="cat_corner_title">Penyuka Kucing &amp; Suasana Tenang</string>
+    <string name="cat_corner_desc">Saat sedang mencari inspirasi gambar atau menyusun materi komunikasi, kehadiran kucing selalu berhasil bikin suasana hati terasa lebih hangat dan damai.</string>
+    <string name="cat_pat_button">Sapa Si Manis</string>
+    <string name="cat_pat_feedback">Meong~ Terima kasih sudah menyapa (%1$d)</string>
+
+    <!-- Bagian Keahlian -->
+    <string name="section_skills_label">KEMAMPUAN</string>
+    <string name="section_skills_title">Keahlian Utama</string>
+    <string name="section_skills_subtitle">Tiga bidang kreatif yang terus aku kembangkan dalam perkuliahan dan proyek personal.</string>
+
+    <!-- Bagian Karya -->
+    <string name="section_works_label">PORTOFOLIO PERSONAL</string>
+    <string name="section_works_title">Karya &amp; Hobi Menggambar</string>
+    <string name="section_works_subtitle">Aku sangat suka menggambar! Ketuk kartu karya di bawah untuk melihat detail ilustrasi lebih dekat.</string>
+    <string name="work_tap_hint">Ketuk untuk lihat detail</string>
+
+    <!-- Bagian Kontak -->
+    <string name="section_contact_label">MARI TERHUBUNG</string>
+    <string name="section_contact_title">Kontak</string>
+    <string name="section_contact_subtitle">Terbuka untuk kolaborasi kreatif, proyek komunikasi digital, dokumentasi acara, atau sekadar menyapa seputar ilustrasi dan kucing.</string>
+    <string name="contact_email_label">Email</string>
+    <string name="contact_email_value">sagamap15@gmail.com</string>
+    <string name="contact_email_action">Kirim Email</string>
+    <string name="contact_instagram_label">Instagram</string>
+    <string name="contact_instagram_value">@shlaauliaa</string>
+    <string name="contact_instagram_action">Buka Profil</string>
+    <string name="snackbar_copied">%1$s berhasil disalin</string>
+    <string name="snackbar_no_app">Tidak menemukan aplikasi untuk membuka tautan, alamat disalin ke papan klip.</string>
+
+    <!-- Footer -->
+    <string name="footer_signature">Sahla Aulia • Humas &amp; Komunikasi Digital UNJ</string>
+    <string name="footer_note">Ceria, dapat diandalkan, dan kalem dalam berkarya.</string>
+</resources>
